@@ -1,26 +1,125 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+@theme {
+  --color-*: initial;
+  --color-white: #fff;
+  --color-blue-100: #4f9cf9;
+  --color-blue-200: #043873;
+  --color-yellow: #ffe492;
+  --color-gray-100: #fefefe;
+  --color-gray-200: #ccc;
+  --color-gray-300: #a1a1a1;
+  --color-black: #212529;
+  --color-figure-yellow: #ffdc4d;
+  --color-figure-blue: #37a3ff;
+  --color-figure-green: #00ca75;
+  --color-figure-red: #ff5758;
+  --color-stroke-blue: #a7cefc;
+  --color-mint: #2e4e73;
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+  --font-*: initial;
+  --font-inter: "Inter", system-ui, sans-serif;
+  --font-dm-sans: "DM Sans", serif;
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
+  --text-*: initial;
+  --text-sm: 1rem;
+  --text-md: 1.125rem;
+  --text-lg: 1.5rem;
+  --text-xl: 1.75rem;
+  --text-2xl: 2.25rem;
+  --text-3xl: 4rem;
+  --text-4xl: 4.5rem;
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  --radius-*: initial;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 16px;
+
+  --size-*: initial;
+  --size-sm: 12px;
+  --size-md: 20px;
+  --size-lg: 26px;
+  --size-xl: 36px;
+  --size-2xl: 50px;
+  --size-3xl: 60px;
+  --size-4xl: 70px;
+  --size-5xl: 80px;
+  --size-6xl: 100px;
+  --size-7xl: 144px;
+  --size-8xl: 178px;
+  --size-9xl: 190px;
+  --size-10xl: 200px;
+  --size-11xl: 214px;
+  --size-12xl: 256px;
+  --size-13xl: 290px;
+  --size-14xl: 320px;
+  --size-15xl: 340px;
+  --size-16xl: 360px;
+  --size-17xl: 370px;
+  --size-18xl: 386px;
+  --size-19xl: 400px;
+  --size-20xl: 420px;
+  --size-21xl: 450px;
+  --size-22xl: 472px;
+  --size-23xl: 480px;
+  --size-24xl: 500px;
+  --size-25xl: 520px;
+  --size-26xl: 530px;
+  --size-27xl: 550px;
+  --size-28xl: 600px;
+  --size-29xl: 660px;
+  --size-30xl: 686px;
+  --size-31xl: 748px;
+  --size-32xl: 824px;
+
+  --max-w-*: initial;
+  --max-w-sm: 500px;
+
+  --gap-*: initial;
+  --gap-sm: 4px;
+  --gap-md: 8px;
+  --gap-lg: 10px;
+  --gap-xl: 14px;
+  --gap-xl: 16px;
+  --gap-xl: 20px;
+  --gap-xl: 24px;
+  --gap-xl: 28px;
+  --gap-xl: 32px;
+  --gap-xl: 40px;
+  --gap-xl: 50px;
+  --gap-xl: 60px;
+  --gap-xl: 80px;
+  --gap-xl: 100px;
+
+  --inset-*: initial;
+  --inset-1/2: 50%;
+  --inset-2/3: 66%;
+  --inset-1/3: 30%;
+  --inset-beauty-underline: 90%;
+  --inset-sm: 162px;
+  --inset-md: 265px;
+
+  --space-*: initial;
+  --space-sm: 10px;
+  --space-md: 14px;
+  --space-lg: 16px;
+  --space-xl: 20px;
+  --space-2xl: 24px;
+  --space-3xl: 32px;
+  --space-4xl: 40px;
+  --space-5xl: 44px;
+  --space-6xl: 48px;
+  --space-7xl: 60px;
+  --space-8xl: 80px;
+  --space-9xl: 100px;
+  --space-10xl: 140px;
+  --space-11xl: 220px;
+
+  --breakpoint-*: initial;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 1152px;
+  --breakpoint-xl: 1400px;
+  --breakpoint-2xl: 1920px;
 }
